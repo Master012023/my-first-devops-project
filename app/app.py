@@ -13,7 +13,7 @@ def home():
             <h1>Welcome to My DevOps Project!</h1>
             <h2>CI/CD Pipeline Successful</h2>
             <p>Application: Python Flask</p>
-            <p>Platform: Kubernetes</p>
+            <p>Platform: Kubernetes:V1</p>
             <p>Status: Running Successfully</p>
         </body>
     </html>
